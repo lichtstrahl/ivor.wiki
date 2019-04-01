@@ -1,5 +1,5 @@
 # Виртуальный собеседник Ivor 
-Ivor - (Игорь Владимирович, orator - говорящий (лат.))
+Ivor - (**И**горь **В**ладимирович, orat**or** - говорящий (лат.))
 
 * [Команда](https://github.com/lichtstrahl/ivor/wiki/Contributors)
 * [Описание](https://github.com/lichtstrahl/ivor/wiki/Description)
