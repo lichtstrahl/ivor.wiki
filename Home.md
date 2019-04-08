@@ -1,5 +1,5 @@
 # Виртуальный собеседник Ivor 
-Ivor (v.SSH) - (**И**горь **В**ладимирович, orat**or** - говорящий (лат.), SSH - Server Sanya Shilov)
+Ivor (v.SSH) - (**И**горь **В**ладимирович, orat**or** - говорящий (лат.), SSH - **S**erver **S**anya **S**hilov)
 
 * [Команда](https://github.com/lichtstrahl/ivor/wiki/Contributors)
 * [Описание](https://github.com/lichtstrahl/ivor/wiki/Description)
